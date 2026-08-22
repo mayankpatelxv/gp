@@ -1,0 +1,13 @@
+{
+  "name": "securevision",
+  "private": true,
+  "description": "Gujarat Police SCRB SecureVision command center (React + Node.js)",
+  "scripts": {
+    "install:all": "npm install --prefix backend && npm install --prefix frontend",
+    "dev": "concurrently -n api,web -c cyan,magenta \"npm run dev --prefix backend\" \"npm run dev --prefix frontend\"",
+    "start": "npm run dev"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
